@@ -30,6 +30,6 @@ The processor framework is a component and needs to be added in the `<comps></co
 
 `colorCoded` lets processDefs control the second color of buildings, the color needs to be set per process
 
-`capacity` is now defined per comp instead of per process and all processes share it - processes have a new field `capacityFactor` which controls how much space they take up
+`capacity` is now defined per comp instead of per process and all processes share it - processes have a new field which controls how much space they take up
 
 `processes` is a list of all processDefs the comp uses - as with other defs the defName is what is required here
