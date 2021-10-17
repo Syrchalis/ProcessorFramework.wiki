@@ -1,4 +1,4 @@
-Processor Framework is, as the name implies, a Framework and as such should be used as dependency for mods. 
+Processor Framework is, as the name implies, a framework and as such should be used as dependency for mods. 
 
 Use the navigation bar on the right to jump to topics.
 
