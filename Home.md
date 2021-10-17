@@ -12,10 +12,10 @@ Use the navigation bar on the right to jump to topics.
 
 ![](https://i.imgur.com/PFrs6xH.gif)
 
-### Other Features
-* **Ingredient Transfer**
+## Other Features
+* ``Ingredient Transfer`
 If your input item has any ingredients they will be transferred to the output item. This only works if both, input and output, have the `CompIngredients`.
-* **Power & Fuel Support**
+* `Power & Fuel Support`
 You can add `CompPowerTrader` and `CompRefuelable` to the processor and they will work with the processor comp.
 
 
