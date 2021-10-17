@@ -54,6 +54,6 @@ If the temperature is between the safe and ideal temperature, the speed will be 
 * `usesQuality` set this to true if you want your product to get a quality based on how long it was processed
 * `qualityDays` this is a series of seven numbers that define the days needed to reach a quality level, the first number is how long it takes to reach awful quality and thus the time before there is a product, to skip a quality you can set several numbers to the same value, e.g. (3, 3, 3, 6, 9, 12, 15) means after 3 days you will have a normal quality product, good after 6 days, excellent after 12 and so on, lastly - if you use the quality feature `processDays` will have no effect on the process
 * `colorCoded` only works if your building has a texture with a mask and the mask has an area for the second color defined (black = no color, red = first color, green = second color). If true the green area in the mask will be colored when this process is selected - you also need to set
-`<thingClass>UniversalFermenter.Building_ColorCoded</thingClass>` see image below for how it will look like
+`<thingClass>ProcessorFramework.Building_ColorCoded</thingClass>` see image below for how it will look like
 * `color` the color that is used for this process if colorCoded is set to true
 * `customLabel` allows naming the button/float menu option for the process directly, if this string is empty or not set the label of the product will be used
