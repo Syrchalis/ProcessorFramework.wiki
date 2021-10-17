@@ -1,4 +1,4 @@
-Processes are defined in processDefs. Since this def is not from RimWorld itself you need to add the namespace to it's name. `<ProcessorFramework.ProcessDef></ProcessorFramework.ProcessDef>`
+Processes are defined in processDefs. Since these defs are not from RimWorld itself you need to add the namespace of the framework to their name. `<ProcessorFramework.ProcessDef></ProcessorFramework.ProcessDef>`
 
 ```xml
 <ProcessorFramework.ProcessDef>
