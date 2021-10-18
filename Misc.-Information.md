@@ -1,3 +1,7 @@
+* Any limitations that one should know?
+
+There is one. Processes on the same building can not share ingredients. This is because ingredients are the basis for WorkGivers and using an ingredient as starting point it wouldn't be possible to tell for which process it is meant. As workaround you can make an intermediate product that is crafted from the ingredient.
+
 * How do you add a process that requires multiple ingredients combined or a set amount of different ingredients?
 
 This is not possible and I don't intend to implement this feature. If you want a process to require a specific combination of ingredients rather than several ingredients interchangably there is still a solution.
