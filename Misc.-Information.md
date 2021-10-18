@@ -1,0 +1,4 @@
+* How do you add a process that requires multiple ingredients combined or a set amount of different ingredients?
+
+This is not possible and I don't intend to implement this feature. If you want a process to require a specific combination of ingredients rather than several ingredients interchangably there is still a solution.
+You can simply create a recipe for any workbench (take the crafting spot if you want to be flexible) that requires the ingredients you want and output an intermediate product which serves as ingredient for the process. This is similar how beer is not made from hops directly but from wort. Wort in this case could take any combination of ingredients.
